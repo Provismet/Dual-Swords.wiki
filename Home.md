@@ -1,4 +1,4 @@
-Dual Swords is a mod that introduces dual wielding mechanics to Minecraft. Instead of allowing the user to attack with the offhand, they instead gain a damage bonus from holding an offhand sword. Parry, Riposte, and Daisho enchantments enhance the use of an offhand sword.
+Dual Swords is a mod that introduces dual wielding mechanics to Minecraft. Instead of allowing the user to attack with the offhand, they instead gain a damage bonus from holding an offhand sword. [Parry](https://github.com/Provismet/Dual-Swords/wiki/Parry), [Riposte](https://github.com/Provismet/Dual-Swords/wiki/Riposte), and [Daisho](https://github.com/Provismet/Dual-Swords/wiki/Daisho) enchantments enhance the use of an offhand sword.
 
 ## Sword Attributes
 | Material | Mainhand Damage | Offhand Damage |
