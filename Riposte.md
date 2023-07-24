@@ -3,7 +3,7 @@ An offhand weapon enchantment introduced in Dual Swords.
 ## Mechanics
 Riposte increases the damage dealt to melee attackers when performing a parry.
 
-Damage is increased by: 1 per level.
+Damage is increased by: `1 * level`
 
 ## Compatibility
 Riposte is incompatible with the following enchantments:
